@@ -1,0 +1,4 @@
+* @project-lead
+/docs/ @architect
+/src/ @architect
+/tests/ @qa-engineer
