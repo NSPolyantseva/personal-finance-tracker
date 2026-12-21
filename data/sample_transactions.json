@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "tx_type": "income",
+    "amount": "85000.00",
+    "category": "Зарплата",
+    "date": "2026-12-05",
+    "description": "Основной доход"
+  },
+  {
+    "id": 2,
+    "tx_type": "expense",
+    "amount": "18500.00",
+    "category": "Продукты",
+    "date": "2026-12-08",
+    "description": "Покупки в супермаркете"
+  },
+  {
+    "id": 3,
+    "tx_type": "expense",
+    "amount": "6400.00",
+    "category": "Транспорт",
+    "date": "2026-12-10",
+    "description": "Проездной и топливо"
+  },
+  {
+    "id": 4,
+    "tx_type": "expense",
+    "amount": "9200.00",
+    "category": "Коммунальные услуги",
+    "date": "2026-12-12",
+    "description": "Оплата ЖКУ и интернета"
+  },
+  {
+    "id": 5,
+    "tx_type": "expense",
+    "amount": "5300.00",
+    "category": "Здоровье",
+    "date": "2026-12-15",
+    "description": "Аптека и обследование"
+  }
+]
