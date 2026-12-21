@@ -14,3 +14,6 @@ python -m unittest discover -s tests -v
 - `develop` — интеграционная ветка
 - `stage/01-initiation` ... `stage/06-deployment` — этапы жизненного цикла ИС
 - `feature/transactions`, `feature/analytics` — функциональные ветки реализации
+
+## Лицензия
+Учебный проект.
